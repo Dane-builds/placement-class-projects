@@ -1,0 +1,49 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class table {
+public:
+    string colour;
+    int l, b;
+
+    table() {
+        l = 0;
+        b = 0;
+        colour = "Nil";
+        cout << "\nDefault Constructor: ";
+        cout << l << " " << b << " " << colour;
+    }
+
+    table(int len, int br) {
+        l = len;
+        b = br;
+        colour = "Nil";
+        cout << "\nLength and Breadth: ";
+        cout << l << " " << b << " " << colour;
+    }
+
+    table(string c) {
+        l = 0;
+        b = 0;
+        colour = c;
+        cout << "\nColour: ";
+        cout << l << " " << b << " " << colour;
+    }
+    table(int i, int cc, string abc) {
+        l = i;
+        b = cc;
+        colour = abc;
+        cout << "\nAll Values: ";
+        cout << l << " " << b << " " << colour;
+    }
+};
+
+int main() {
+    table t1;
+    table t2(5, 10);
+    table t3("Blue");
+    table t4(15, 100, "Bluepink");
+
+    return 0;
+}

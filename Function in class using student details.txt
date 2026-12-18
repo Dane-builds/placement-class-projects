@@ -1,0 +1,28 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class student {
+public:
+    int rollno;
+    string name;
+
+    void setval(int r, string n) {
+        rollno = r;
+        name = n;
+    }
+
+    void display() {
+        cout << "Student Name: " << name << endl;
+        cout << "Roll Number: " << rollno << endl;
+    }
+};
+
+int main() {
+    student cp;
+
+    cp.setval(143, "Gopikasri");
+    cp.display();
+
+    return 0;
+}
